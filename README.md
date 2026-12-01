@@ -3,8 +3,8 @@
 > **Projects**<br>
 > 💜 **Current:** Organising [DurHack 2026](https://durhack.com/)<br>
 > 🎓 **Ongoing:** MEng Advanced Project on the Frustration Index of Signed Graphs<br>
-> ⚙️ **Previous:** Hacking at Hack the North 2026 with a [*GPTZero x LinkedIn Badge App*](https://github.com/Oscar-Ryley/Hack-the-North-2026)<br>
 > ☀️ **Summer:** EPSRC-funded research on [*Flood Risk Visualisation*](https://github.com/Oscar-Ryley/Flood-Risk-Exposure), part of the £1m SAT-Guard grant.  
+> ⚙️ **Previous:** Hacking at Hack the North 2026 with a [*GPTZero x LinkedIn Badge App*](https://github.com/Oscar-Ryley/Hack-the-North-2026)<br>
 
 <div align="center" style="white-space: nowrap;">
   <a href="https://oscarryley.com/map" target="_blank" rel="noopener noreferrer"><img src="./assets/hackathon-stats.svg" alt="Hackathon stats" width="340" height="160" style="vertical-align:middle;margin-right:8px;" /></a><a href="https://oscarryley.com/map" target="_blank" rel="noopener noreferrer"><img alt="Hackathon map" src="https://s.wordpress.com/mshots/v1/https://oscarryley.com/map/preview?w=960?v5" width="160" height="160" style="height:160px;width:30%;max-width:320px;vertical-align:middle;border-radius:8px;object-fit:cover;" /></a>
